@@ -1,7 +1,7 @@
 # Atomic-Orbitals-in-Blender $\psi_{n m l}$
 
 
-Use Blender's powerfull raytracing engine to plot hydrogen-like atomic wavefunctions and probability density distributions in 3D space.
+Use Blender's powerfull raytracing engine to plot hydrogen-like spherical harmonic wave functions and probability density distributions in 3D space.
 
 ![](https://github.com/dom128/Atomic-Orbitals-in-Blender/blob/main/631_1080.png)
 
