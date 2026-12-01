@@ -18,3 +18,7 @@ ${\rho(\vec{x})=\left|\psi_{n m l}(\vec{x})\right|^2}$
 
 **Right:** Wave functions 
 ${\psi_{nml}(\vec{x})=\left\langle\vec{x}|n,m,l\right\rangle}$
+
+## NOTICE
+Thanks to Rich Sedman for demonstrating volume rendering using .osl shaders in Blender in his forum answer on Blender Stack Exchange
+![procedural-volumetric-texture-generated-from-a-script](https://blender.stackexchange.com/questions/100125/procedural-volumetric-texture-generated-from-a-script/101936#101936).
